@@ -250,8 +250,8 @@
 
   "_04_RODAPES": "Deixe vazio para não exibir o texto. Configurações independentes.",
   "rodapes": {
-    "login": "",
-    "principal": ""
+    "login": "teste tela de login",
+    "principal": "teste tela principal"
   },
   "_ajuda_rodapes": {
     "login": "Faixa inferior na seleção de servidores.",
@@ -260,15 +260,15 @@
 
   "_05_TEXTO_LOGIN": "Um único texto centralizado abaixo da imagem à direita. As linhas se ajustam ao espaço.",
   "textos": {
-    "login_direita": ""
+    "login_direita": "Bem Vindo!"
   },
 
   "_06_SUPORTE": "0 oculta e 1 mostra em cada tela. O mesmo contato serve às duas.",
   "suporte": {
     "ativo_login": 0,
-    "ativo_principal": 0,
+    "ativo_principal": 1,
     "nome_botao": "Suporte / Contratar",
-    "telefone": ""
+    "telefone": "11985807504"
   },
   "_ajuda_suporte": {
     "ativo_login": "Botão no canto do login.",
@@ -278,7 +278,7 @@
   },
 
   "_07_TEMA": "Escolha um número de 1 a 26 para o menu principal.",
-  "tema": 20,
+  "tema": 1,
 
   "_08_ATUALIZACAO": "Intervalos em segundos. Mínimo de 5 e máximo de 3600.",
   "atualizacao": {
