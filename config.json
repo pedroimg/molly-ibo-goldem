@@ -1,200 +1,268 @@
 {
+  "_TUTORIAIS": {
+    "01_SERVIDORES": "Mantenha cada id para preservar o login salvo. Use 1 para mostrar e 0 para ocultar.",
+    "ajuda_servidores": {
+      "id": "Identificador fixo e único. Nunca reutilize para outro provedor.",
+      "ativo": "1 ligado, 0 desligado.",
+      "sigla": "Código único digitado no login, por exemplo SP.",
+      "nome": "Nome no cartão da conta.",
+      "dns": "Endereço do servidor, por exemplo https:\/\/tv.example.org:443, sem \/get.php. Prefira HTTPS."
+    },
+    "02_ACESSOS_GRATIS": "Até três botões. Dados públicos. Use apenas contas de demonstração destinadas ao público.",
+    "ajuda_gratis": {
+      "id": "Identificador fixo do teste.",
+      "ativo": "1 mostra e 0 oculta. Ocultar não revoga o acesso no servidor.",
+      "nome_botao": "Texto do botão gratuito.",
+      "dns": "Endereço completo como nos servidores.",
+      "usuario": "Usuário público do teste.",
+      "senha": "Senha pública do teste. Nunca inclua credenciais particulares."
+    },
+    "03_IMAGENS": "Links diretos de PNG ou GIF. URL vazia usa o padrão. Ajuste 1 mostra inteira, 2 preenche com corte, 3 estica.",
+    "ajuda_imagens": {
+      "logo": "Logo pequeno no topo e nas telas internas. Vazio mantém o logo original.",
+      "imagem_login_direita": "Arte independente à direita do login. Use PNG transparente. Ajuste proporcional automático.",
+      "fundo_login": "Fundo da lista de servidores.",
+      "fundo_principal": "Fundo do menu. Também é usado nas pastas sem imagem específica.",
+      "fundo_canais": "Fundo das listas de canais.",
+      "fundo_filmes": "Fundo das listas de filmes.",
+      "fundo_series": "Fundo das listas de séries.",
+      "suporte": "Imagem ou QR no contato de suporte.",
+      "gratis_1": "Imagem do primeiro teste.",
+      "gratis_2": "Imagem do segundo teste.",
+      "gratis_3": "Imagem do terceiro teste.",
+      "ads": "JPG, PNG ou GIF no espaço original de anúncios. URL vazia oculta.",
+      "fundo_carregamento": "Fundo da GIF após Entrar. Vazio usa o principal, depois o login."
+    },
+    "04_RODAPES": "Deixe vazio para não exibir o texto. Configurações independentes.",
+    "ajuda_rodapes": {
+      "login": "Faixa inferior na seleção de servidores.",
+      "principal": "Faixa inferior no menu principal."
+    },
+    "05_TEXTO_LOGIN": "Um único texto centralizado abaixo da imagem à direita. As linhas se ajustam ao espaço.",
+    "06_SUPORTE": "0 oculta e 1 mostra em cada tela. O mesmo contato serve às duas.",
+    "ajuda_suporte": {
+      "ativo_login": "Botão no canto do login.",
+      "ativo_principal": "Botão no canto do menu principal.",
+      "nome_botao": "Texto do botão e título da janela.",
+      "telefone": "Contato com DDD. A imagem fica em imagens → suporte."
+    },
+    "07_TEMA": "Escolha um número de 1 a 26 para o menu principal.",
+    "08_ATUALIZACAO": "Intervalos em segundos. Mínimo de 5 e máximo de 3600.",
+    "ajuda_atualizacao": {
+      "ao_abrir": "1 fixo. Consulta ao iniciar.",
+      "login_segundos": "Tempo entre consultas na seleção de servidor.",
+      "principal_segundos": "Tempo entre consultas no menu principal.",
+      "durante_reproducao": "0 fixo. Sem consultas do JSON no player."
+    },
+    "ajuda_versao": "Formato compatível com a V4. Mantenha o valor 1.",
+    "texto_servidor": "Substitui o rodapé principal apenas nesta conta. Vazio usa o padrão. Não altera o login.",
+    "degrade": "0 para grafite uniforme, 100 para contraste máximo.",
+    "modelo": "Preencha antes de publicar. Não publique senhas privadas."
+  },
 
-  "_01_SERVIDORES": "Mantenha cada id para preservar o login salvo. Use 1 para mostrar e 0 para ocultar.",
+  "_secao_01": "────────  SERVIDORES  ────────",
   "servidores": [
     {
       "id": "srv01",
       "ativo": 1,
       "sigla": "sp",
-      "nome": "Servidor Super",
-      "dns": "http://gov77.top"
+      "nome": "Super",
+      "dns": "http:\/\/gov77.top",
+      "texto_servidor": ""
     },
     {
       "id": "srv02",
       "ativo": 1,
       "sigla": "cl",
-      "nome": "Seridor Click",
-      "dns": "http://masterminds.cfd"
+      "nome": "Click",
+      "dns": "http:\/\/masterminds.cfd",
+      "texto_servidor": ""
     },
     {
       "id": "srv03",
       "ativo": 0,
       "sigla": "",
       "nome": "",
-      "dns": ""
+      "dns": "",
+      "texto_servidor": ""
     },
     {
       "id": "srv04",
       "ativo": 0,
       "sigla": "",
       "nome": "",
-      "dns": ""
+      "dns": "",
+      "texto_servidor": ""
     },
     {
       "id": "srv05",
       "ativo": 0,
       "sigla": "",
       "nome": "",
-      "dns": ""
+      "dns": "",
+      "texto_servidor": ""
     },
     {
       "id": "srv06",
       "ativo": 0,
       "sigla": "",
       "nome": "",
-      "dns": ""
+      "dns": "",
+      "texto_servidor": ""
     },
     {
       "id": "srv07",
       "ativo": 0,
       "sigla": "",
       "nome": "",
-      "dns": ""
+      "dns": "",
+      "texto_servidor": ""
     },
     {
       "id": "srv08",
       "ativo": 0,
       "sigla": "",
       "nome": "",
-      "dns": ""
+      "dns": "",
+      "texto_servidor": ""
     },
     {
       "id": "srv09",
       "ativo": 0,
       "sigla": "",
       "nome": "",
-      "dns": ""
+      "dns": "",
+      "texto_servidor": ""
     },
     {
       "id": "srv10",
       "ativo": 0,
       "sigla": "",
       "nome": "",
-      "dns": ""
+      "dns": "",
+      "texto_servidor": ""
     },
     {
       "id": "srv11",
       "ativo": 0,
       "sigla": "",
       "nome": "",
-      "dns": ""
+      "dns": "",
+      "texto_servidor": ""
     },
     {
       "id": "srv12",
       "ativo": 0,
       "sigla": "",
       "nome": "",
-      "dns": ""
+      "dns": "",
+      "texto_servidor": ""
     },
     {
       "id": "srv13",
       "ativo": 0,
       "sigla": "",
       "nome": "",
-      "dns": ""
+      "dns": "",
+      "texto_servidor": ""
     },
     {
       "id": "srv14",
       "ativo": 0,
       "sigla": "",
       "nome": "",
-      "dns": ""
+      "dns": "",
+      "texto_servidor": ""
     },
     {
       "id": "srv15",
       "ativo": 0,
       "sigla": "",
       "nome": "",
-      "dns": ""
+      "dns": "",
+      "texto_servidor": ""
     },
     {
       "id": "srv16",
       "ativo": 0,
       "sigla": "",
       "nome": "",
-      "dns": ""
+      "dns": "",
+      "texto_servidor": ""
     },
     {
       "id": "srv17",
       "ativo": 0,
       "sigla": "",
       "nome": "",
-      "dns": ""
+      "dns": "",
+      "texto_servidor": ""
     },
     {
       "id": "srv18",
       "ativo": 0,
       "sigla": "",
       "nome": "",
-      "dns": ""
+      "dns": "",
+      "texto_servidor": ""
     },
     {
       "id": "srv19",
       "ativo": 0,
       "sigla": "",
       "nome": "",
-      "dns": ""
+      "dns": "",
+      "texto_servidor": ""
     },
     {
       "id": "srv20",
       "ativo": 0,
       "sigla": "",
       "nome": "",
-      "dns": ""
+      "dns": "",
+      "texto_servidor": ""
     }
   ],
-  "_ajuda_servidores": {
-    "id": "Identificador fixo e único. Nunca reutilize para outro provedor.",
-    "ativo": "1 ligado, 0 desligado.",
-    "sigla": "Código único digitado no login, por exemplo SP.",
-    "nome": "Nome no cartão da conta.",
-    "dns": "Endereço do servidor, por exemplo https://tv.example.org:443, sem /get.php. Prefira HTTPS."
-  },
 
-  "_02_ACESSOS_GRATIS": "Até três botões. Dados públicos. Use apenas contas de demonstração destinadas ao público.",
+  "_secao_02": "────────  ACESSOS GRÁTIS  ────────",
   "acessos_gratis": [
     {
       "id": "teste1",
       "ativo": 1,
-      "nome_botao": "Acesso grátis para teste",
-      "dns": "http://masterminds.cfd",
+      "nome_botao": "Grátis 1",
+      "dns": "http:\/\/masterminds.cfd",
       "usuario": "47850414",
-      "senha": "33202092"
+      "senha": "33202092",
+      "texto_servidor": ""
     },
     {
       "id": "teste2",
       "ativo": 0,
-      "nome_botao": "Acesso grátis para teste 2",
+      "nome_botao": "",
       "dns": "",
       "usuario": "",
-      "senha": ""
+      "senha": "",
+      "texto_servidor": ""
     },
     {
       "id": "teste3",
       "ativo": 0,
-      "nome_botao": "Acesso grátis para teste 3",
+      "nome_botao": "",
       "dns": "",
       "usuario": "",
-      "senha": ""
+      "senha": "",
+      "texto_servidor": ""
     }
   ],
-  "_ajuda_gratis": {
-    "id": "Identificador fixo do teste.",
-    "ativo": "1 mostra e 0 oculta. Ocultar não revoga o acesso no servidor.",
-    "nome_botao": "Texto do botão gratuito.",
-    "dns": "Endereço completo como nos servidores.",
-    "usuario": "Usuário público do teste.",
-    "senha": "Senha pública do teste. Nunca inclua credenciais particulares."
-  },
 
-  "_03_IMAGENS": "Links diretos de PNG ou GIF. URL vazia usa o padrão. Ajuste 1 mostra inteira, 2 preenche com corte, 3 estica.",
+  "_secao_03": "────────  IMAGENS  ────────",
   "imagens": {
     "fundo_login": {
-      "url": "https://i.ibb.co/YFKfYBLV/aa8ccda4f585.jpg",
+      "url": "https:\/\/i.ibb.co\/YFKfYBLV\/aa8ccda4f585.jpg",
       "ajuste": 2
     },
     "fundo_principal": {
-      "url": "https://i.ibb.co/YFKfYBLV/aa8ccda4f585.jpg",
+      "url": "https:\/\/i.ibb.co\/YFKfYBLV\/aa8ccda4f585.jpg",
       "ajuste": 2
     },
     "logo": {
@@ -232,67 +300,50 @@
     "gratis_3": {
       "url": "",
       "ajuste": 1
+    },
+    "ads": {
+      "url": "https:\/\/i.ibb.co\/YFKfYBLV\/aa8ccda4f585.jpg",
+      "ajuste": 2
+    },
+    "fundo_carregamento": {
+      "url": "https:\/\/i.ibb.co\/YFKfYBLV\/aa8ccda4f585.jpg",
+      "ajuste": 2
     }
   },
-  "_ajuda_imagens": {
-    "logo": "Logo pequeno no topo e nas telas internas. Vazio mantém o logo original.",
-    "imagem_login_direita": "Arte independente à direita do login. Use PNG transparente. Ajuste proporcional automático.",
-    "fundo_login": "Fundo da lista de servidores.",
-    "fundo_principal": "Fundo do menu. Também é usado nas pastas sem imagem específica.",
-    "fundo_canais": "Fundo das listas de canais.",
-    "fundo_filmes": "Fundo das listas de filmes.",
-    "fundo_series": "Fundo das listas de séries.",
-    "suporte": "Imagem ou QR no contato de suporte.",
-    "gratis_1": "Imagem do primeiro teste.",
-    "gratis_2": "Imagem do segundo teste.",
-    "gratis_3": "Imagem do terceiro teste."
-  },
 
-  "_04_RODAPES": "Deixe vazio para não exibir o texto. Configurações independentes.",
+  "_secao_04": "────────  RODAPÉS  ────────",
   "rodapes": {
-    "login": "teste tela de login",
-    "principal": "teste tela principal"
-  },
-  "_ajuda_rodapes": {
-    "login": "Faixa inferior na seleção de servidores.",
-    "principal": "Faixa inferior no menu principal."
+    "login": "",
+    "principal": ""
   },
 
-  "_05_TEXTO_LOGIN": "Um único texto centralizado abaixo da imagem à direita. As linhas se ajustam ao espaço.",
+  "_secao_05": "────────  TEXTO DO LOGIN  ────────",
   "textos": {
-    "login_direita": "Bem Vindo!"
+    "login_direita": ""
   },
 
-  "_06_SUPORTE": "0 oculta e 1 mostra em cada tela. O mesmo contato serve às duas.",
+  "_secao_06": "────────  SUPORTE  ────────",
   "suporte": {
     "ativo_login": 0,
-    "ativo_principal": 1,
-    "nome_botao": "Suporte / Contratar",
-    "telefone": "11985807504"
-  },
-  "_ajuda_suporte": {
-    "ativo_login": "Botão no canto do login.",
-    "ativo_principal": "Botão no canto do menu principal.",
-    "nome_botao": "Texto do botão e título da janela.",
-    "telefone": "Contato com DDD. A imagem fica em imagens → suporte."
+    "ativo_principal": 0,
+    "nome_botao": "",
+    "telefone": ""
   },
 
-  "_07_TEMA": "Escolha um número de 1 a 26 para o menu principal.",
+  "_secao_07": "────────  TEMA  ────────",
   "tema": 1,
 
-  "_08_ATUALIZACAO": "Intervalos em segundos. Mínimo de 5 e máximo de 3600.",
+  "_secao_08": "────────  BOTÕES  ────────",
+  "degrade": 70,
+
+  "_secao_09": "────────  ATUALIZAÇÃO  ────────",
   "atualizacao": {
     "ao_abrir": 1,
     "login_segundos": 5,
     "principal_segundos": 20,
     "durante_reproducao": 0
   },
-  "_ajuda_atualizacao": {
-    "ao_abrir": "1 fixo. Consulta ao iniciar.",
-    "login_segundos": "Tempo entre consultas na seleção de servidor.",
-    "principal_segundos": "Tempo entre consultas no menu principal.",
-    "durante_reproducao": "0 fixo. Sem consultas do JSON no player."
-  },
-  "versao": 1,
-  "_ajuda_versao": "Formato compatível com a V4. Mantenha o valor 1."
+
+  "_secao_10": "────────  FORMATO  ────────",
+  "versao": 1
 }
