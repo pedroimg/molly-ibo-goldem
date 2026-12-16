@@ -30,7 +30,7 @@
   "acessos_gratis": [
     {
       "id": "teste1",
-      "ativo": 0,
+      "ativo": 1,
       "nome_botao": "Acesso grátis para teste",
       "imagem": {
         "url": "",
@@ -77,7 +77,7 @@
       "id": "srv02",
       "ativo": 1,
       "sigla": "cl",
-      "nome": "Click",
+      "nome": "Seridor Click",
       "dns": "http://masterminds.cfd"
     },
     {
