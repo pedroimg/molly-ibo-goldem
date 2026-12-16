@@ -80,10 +80,10 @@
     },
     {
       "id": "srv03",
-      "ativo": 1,
-      "sigla": "ts",
-      "nome": "CLIck2",
-      "dns": "http:\/\/masterminds.cfd",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": "",
       "texto_servidor": ""
     },
     {
