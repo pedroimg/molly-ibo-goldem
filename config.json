@@ -80,10 +80,10 @@
     },
     {
       "id": "srv03",
-      "ativo": 0,
-      "sigla": "",
-      "nome": "",
-      "dns": "",
+      "ativo": 1,
+      "sigla": "ts",
+      "nome": "CLIck2",
+      "dns": "http:\/\/masterminds.cfd",
       "texto_servidor": ""
     },
     {
@@ -314,7 +314,7 @@
   "_secao_04": "────────  RODAPÉS  ────────",
   "rodapes": {
     "login": "teste",
-    "principal": ""
+    "principal": "teste"
   },
 
   "_secao_05": "────────  TEXTO DO LOGIN  ────────",
