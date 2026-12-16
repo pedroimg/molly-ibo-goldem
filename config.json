@@ -75,10 +75,10 @@
     },
     {
       "id": "srv02",
-      "ativo": 0,
-      "sigla": "",
-      "nome": "",
-      "dns": ""
+      "ativo": 1,
+      "sigla": "cl",
+      "nome": "Click",
+      "dns": "http://click.nosaloja.sbs"
     },
     {
       "id": "srv03",
