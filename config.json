@@ -313,8 +313,8 @@
 
   "_secao_04": "────────  RODAPÉS  ────────",
   "rodapes": {
-    "login": "teste",
-    "principal": "teste"
+    "login": "teste tela de login",
+    "principal": "teste tela principal"
   },
 
   "_secao_05": "────────  TEXTO DO LOGIN  ────────",
