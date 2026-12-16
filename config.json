@@ -31,14 +31,14 @@
     {
       "id": "teste1",
       "ativo": 0,
-      "nome_botao": "Acesso grátis para teste 1",
+      "nome_botao": "Acesso grátis para teste",
       "imagem": {
         "url": "",
         "ajuste": 1
       },
-      "dns": "",
-      "usuario": "",
-      "senha": ""
+      "dns": "http://masterminds.cfd",
+      "usuario": "47850414",
+      "senha": "33202092"
     },
     {
       "id": "teste2",
