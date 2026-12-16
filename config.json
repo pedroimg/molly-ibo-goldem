@@ -68,10 +68,10 @@
   "servidores": [
     {
       "id": "srv01",
-      "ativo": 0,
-      "sigla": "SP",
-      "nome": "Servidor SP",
-      "dns": ""
+      "ativo": 1,
+      "sigla": "sp",
+      "nome": "Servidor Super",
+      "dns": "http://gov77.top"
     },
     {
       "id": "srv02",
