@@ -1,0 +1,210 @@
+{
+  "versao": 1,
+  "instrucoes": [
+    "1 ativa e 0 desativa. Mantenha o ID de cada servidor ao trocar sigla, nome ou DNS. Use siglas únicas.",
+    "Preencha dns com o endereço completo do servidor, incluindo protocolo e porta se necessário. Prefira HTTPS.",
+    "Use links diretos PNG ou GIF. Ajuste 1 mostra a imagem inteira, 2 preenche com corte, 3 estica.",
+    "O arquivo é público. Nunca coloque dados pessoais ou senhas privadas. Use somente acessos de demonstração destinados ao público."
+  ],
+  "atualizacao": {
+    "ao_abrir": 1,
+    "login_segundos": 5,
+    "principal_segundos": 20,
+    "durante_reproducao": 0
+  },
+  "tema": 1,
+  "imagens": {
+    "fundo_login": {
+      "url": "",
+      "ajuste": 2
+    },
+    "fundo_principal": {
+      "url": "",
+      "ajuste": 2
+    },
+    "logo": {
+      "url": "",
+      "ajuste": 1
+    }
+  },
+  "acessos_gratis": [
+    {
+      "id": "teste1",
+      "ativo": 0,
+      "nome_botao": "Acesso grátis para teste 1",
+      "imagem": {
+        "url": "",
+        "ajuste": 1
+      },
+      "dns": "",
+      "usuario": "",
+      "senha": ""
+    },
+    {
+      "id": "teste2",
+      "ativo": 0,
+      "nome_botao": "Acesso grátis para teste 2",
+      "imagem": {
+        "url": "",
+        "ajuste": 1
+      },
+      "dns": "",
+      "usuario": "",
+      "senha": ""
+    },
+    {
+      "id": "teste3",
+      "ativo": 0,
+      "nome_botao": "Acesso grátis para teste 3",
+      "imagem": {
+        "url": "",
+        "ajuste": 1
+      },
+      "dns": "",
+      "usuario": "",
+      "senha": ""
+    }
+  ],
+  "servidores": [
+    {
+      "id": "srv01",
+      "ativo": 0,
+      "sigla": "SP",
+      "nome": "Servidor SP",
+      "dns": ""
+    },
+    {
+      "id": "srv02",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": ""
+    },
+    {
+      "id": "srv03",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": ""
+    },
+    {
+      "id": "srv04",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": ""
+    },
+    {
+      "id": "srv05",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": ""
+    },
+    {
+      "id": "srv06",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": ""
+    },
+    {
+      "id": "srv07",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": ""
+    },
+    {
+      "id": "srv08",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": ""
+    },
+    {
+      "id": "srv09",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": ""
+    },
+    {
+      "id": "srv10",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": ""
+    },
+    {
+      "id": "srv11",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": ""
+    },
+    {
+      "id": "srv12",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": ""
+    },
+    {
+      "id": "srv13",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": ""
+    },
+    {
+      "id": "srv14",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": ""
+    },
+    {
+      "id": "srv15",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": ""
+    },
+    {
+      "id": "srv16",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": ""
+    },
+    {
+      "id": "srv17",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": ""
+    },
+    {
+      "id": "srv18",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": ""
+    },
+    {
+      "id": "srv19",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": ""
+    },
+    {
+      "id": "srv20",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": ""
+    }
+  ]
+}
