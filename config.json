@@ -232,12 +232,12 @@
       "nome_botao": "Grátis 1",
       "dns": "http:\/\/masterminds.cfd",
       "usuario": "47850414",
-      "senha": "33202092xx",
+      "senha": "33202092",
       "texto_servidor": "Servidor Gratuito, pode travar ou ficar sem sinal em qualquer momento!"
     },
     {
       "id": "teste2",
-      "ativo": 0,
+      "ativo": 1,
       "nome_botao": "",
       "dns": "http://gisa.conexao.sbs",
       "usuario": "361603441",
