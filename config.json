@@ -239,7 +239,7 @@
       "id": "teste2",
       "ativo": 1,
       "nome_botao": "Grátis 2",
-      "dns": "http://gisa.conexao.sbs",
+      "dns": "http:\/\/gisa.conexao.sbs",
       "usuario": "361603441",
       "senha": "862982659",
       "texto_servidor": "Servidor Gratuito, pode travar ou ficar sem sinal em qualquer momento!"
@@ -313,7 +313,7 @@
 
   "_secao_04": "────────  RODAPÉS  ────────",
   "rodapes": {
-    "login": "Escolha o servidor!",
+    "login": "Escolha o servidor! Obrigado...",
     "principal": ""
   },
 
