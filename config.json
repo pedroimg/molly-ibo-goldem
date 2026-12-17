@@ -313,13 +313,13 @@
 
   "_secao_04": "────────  RODAPÉS  ────────",
   "rodapes": {
-    "login": "",
+    "login": "Escolha o servidor!",
     "principal": ""
   },
 
   "_secao_05": "────────  TEXTO DO LOGIN  ────────",
   "textos": {
-    "login_direita": ""
+    "login_direita": "Bem Vindo!"
   },
 
   "_secao_06": "────────  SUPORTE  ────────",
@@ -327,7 +327,7 @@
     "ativo_login": 0,
     "ativo_principal": 0,
     "nome_botao": "",
-    "telefone": ""
+    "telefone": "whats 11985807504"
   },
 
   "_secao_07": "────────  TEMA  ────────",
