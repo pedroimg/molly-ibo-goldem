@@ -258,19 +258,19 @@
   "_secao_03": "────────  IMAGENS  ────────",
   "imagens": {
     "fundo_login": {
-      "url": "https://i.ibb.co/8LwtzBbP/f349fa4c155e.png",
+      "url": "https:\/\/i.ibb.co\/8LwtzBbP\/f349fa4c155e.png",
       "ajuste": 2
     },
     "fundo_principal": {
-      "url": "https://i.ibb.co/8LwtzBbP/f349fa4c155e.png",
+      "url": "https:\/\/i.ibb.co\/8LwtzBbP\/f349fa4c155e.png",
       "ajuste": 2
     },
     "logo": {
-      "url": "https://i.ibb.co/fGp1ps1T/35939b86c4f1.png",
+      "url": "https:\/\/i.ibb.co\/fGp1ps1T\/35939b86c4f1.png",
       "ajuste": 1
     },
     "imagem_login_direita": {
-      "url": "https://i.ibb.co/fGp1ps1T/35939b86c4f1.png",
+      "url": "https:\/\/i.ibb.co\/fGp1ps1T\/35939b86c4f1.png",
       "ajuste": 1
     },
     "fundo_canais": {
@@ -302,18 +302,18 @@
       "ajuste": 1
     },
     "ads": {
-      "url": "https://i.ibb.co/fGp1ps1T/35939b86c4f1.png",
+      "url": "https:\/\/i.ibb.co\/fGp1ps1T\/35939b86c4f1.png",
       "ajuste": 2
     },
     "fundo_carregamento": {
-      "url": "https://i.ibb.co/8LwtzBbP/f349fa4c155e.png",
+      "url": "https:\/\/i.ibb.co\/8LwtzBbP\/f349fa4c155e.png",
       "ajuste": 2
     }
   },
 
   "_secao_04": "────────  RODAPÉS  ────────",
   "rodapes": {
-    "login": "Escolha o servidor! Obrigado!",
+    "login": "Escolha o servidor!",
     "principal": ""
   },
 
