@@ -349,5 +349,11 @@
   "versao": 1,
   "transparencia": 50,
   "cor_botoes": 13,
-  "radios": []
+  "radios": [
+    {
+      "ativo": 1,
+      "nome": "Antena 1",
+      "link": "https:\/\/antenaone.crossradio.com.br:443\/stream\/9"
+    }
+  ]
 }
