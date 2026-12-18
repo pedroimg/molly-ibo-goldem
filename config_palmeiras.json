@@ -70,7 +70,8 @@
       "sigla": "sp",
       "nome": "Super",
       "dns": "http:\/\/gov77.top",
-      "texto_servidor": ""
+      "texto_servidor": "",
+      "mensagem_bloqueio": "Disponível apenas para planos pagos."
     },
     {
       "id": "srv02",
@@ -235,7 +236,9 @@
       "dns": "http:\/\/masterminds.cfd",
       "usuario": "47850414",
       "senha": "33202092",
-      "texto_servidor": "Servidor Gratuito, pode travar ou ficar sem sinal em qualquer momento!"
+      "texto_servidor": "Servidor Gratuito, pode travar ou ficar sem sinal em qualquer momento!",
+      "mensagem_bloqueio": "Disponível apenas para planos pagos.",
+      "bloquear_canais": 1
     },
     {
       "id": "teste2",
@@ -244,7 +247,8 @@
       "dns": "http:\/\/gisa.conexao.sbs",
       "usuario": "361603441",
       "senha": "862982659",
-      "texto_servidor": "Servidor Gratuito, pode travar ou ficar sem sinal em qualquer momento!"
+      "texto_servidor": "Servidor Gratuito, pode travar ou ficar sem sinal em qualquer momento!",
+      "mensagem_bloqueio": "Disponível apenas para planos pagos."
     },
     {
       "id": "teste3",
