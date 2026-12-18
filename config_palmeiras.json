@@ -57,7 +57,8 @@
     "ajuda_versao": "Formato compatível com a V4. Mantenha o valor 1.",
     "texto_servidor": "Substitui o rodapé principal apenas nesta conta. Vazio usa o padrão. Não altera o login.",
     "modelo": "Preencha antes de publicar. Não publique senhas privadas.",
-    "transparencia": "Somente no menu principal. 0 = fundo sólido, 100 = fundo transparente. Artes com texto integrado mantêm visibilidade mínima."
+    "transparencia": "Somente no menu principal. 0 = fundo sólido, 100 = fundo transparente. Artes com texto integrado mantêm visibilidade mínima.",
+    "cor_botoes": "1 a 10 comuns e 11 a 20 metálicas, na mesma ordem. Preto, cinza, verde, azul, vermelho, laranja, rosa, amarelo, roxo e turquesa."
   },
 
   "_secao_01": "────────  SERVIDORES  ────────",
@@ -345,5 +346,6 @@
 
   "_secao_10": "────────  FORMATO  ────────",
   "versao": 1,
-  "transparencia": 50
+  "transparencia": 50,
+  "cor_botoes": 13
 }
