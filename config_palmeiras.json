@@ -354,6 +354,11 @@
       "ativo": 1,
       "nome": "Antena 1",
       "link": "https:\/\/antenaone.crossradio.com.br:443\/stream\/9"
+    },
+    {
+      "ativo": 1,
+      "nome": "Top FM",
+      "link": "https:\/\/ice.fabricahost.com.br:443\/topfm1041sp"
     }
   ]
 }
