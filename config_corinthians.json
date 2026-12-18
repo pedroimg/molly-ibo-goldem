@@ -1,1 +1,378 @@
+{
+  "_TUTORIAIS": {
+    "01_SERVIDORES": "Mantenha cada id para preservar o login salvo. Use 1 para mostrar e 0 para ocultar.",
+    "ajuda_servidores": {
+      "id": "Identificador fixo e único. Nunca reutilize para outro provedor.",
+      "ativo": "1 ligado, 0 desligado.",
+      "sigla": "Código único digitado no login, por exemplo SP.",
+      "nome": "Nome no cartão da conta.",
+      "dns": "Endereço do servidor, por exemplo https:\/\/tv.example.org:443, sem \/get.php. Prefira HTTPS."
+    },
+    "02_ACESSOS_GRATIS": "Até três botões. Dados públicos. Use apenas contas de demonstração destinadas ao público.",
+    "ajuda_gratis": {
+      "id": "Identificador fixo do teste.",
+      "ativo": "1 mostra e 0 oculta. Ocultar não revoga o acesso no servidor.",
+      "nome_botao": "Texto do botão gratuito.",
+      "dns": "Endereço completo como nos servidores.",
+      "usuario": "Usuário público do teste.",
+      "senha": "Senha pública do teste. Nunca inclua credenciais particulares."
+    },
+    "03_IMAGENS": "Links diretos de PNG ou GIF. URL vazia usa o padrão. Ajuste 1 mostra inteira, 2 preenche com corte, 3 estica.",
+    "ajuda_imagens": {
+      "logo": "Logo pequeno no topo e nas telas internas. Vazio mantém o logo original.",
+      "imagem_login_direita": "Arte independente à direita do login. Use PNG transparente. Ajuste proporcional automático.",
+      "fundo_login": "Fundo da lista de servidores.",
+      "fundo_principal": "Fundo do menu. Também é usado nas pastas sem imagem específica.",
+      "fundo_canais": "Fundo das listas de canais.",
+      "fundo_filmes": "Fundo das listas de filmes.",
+      "fundo_series": "Fundo das listas de séries.",
+      "suporte": "Imagem ou QR no contato de suporte.",
+      "gratis_1": "Imagem do primeiro teste.",
+      "gratis_2": "Imagem do segundo teste.",
+      "gratis_3": "Imagem do terceiro teste.",
+      "ads": "JPG, PNG ou GIF no espaço original de anúncios. URL vazia oculta.",
+      "fundo_carregamento": "Fundo da GIF após Entrar. Vazio usa o principal, depois o login."
+    },
+    "04_RODAPES": "Deixe vazio para não exibir o texto. Configurações independentes.",
+    "ajuda_rodapes": {
+      "login": "Faixa inferior na seleção de servidores.",
+      "principal": "Faixa inferior no menu principal."
+    },
+    "05_TEXTO_LOGIN": "Um único texto centralizado abaixo da imagem à direita. As linhas se ajustam ao espaço.",
+    "06_SUPORTE": "0 oculta e 1 mostra em cada tela. O mesmo contato serve às duas.",
+    "ajuda_suporte": {
+      "ativo_login": "Botão no canto do login.",
+      "ativo_principal": "Botão no canto do menu principal.",
+      "nome_botao": "Texto do botão e título da janela.",
+      "telefone": "Contato com DDD. A imagem fica em imagens → suporte."
+    },
+    "07_TEMA": "Escolha um número de 1 a 26 para o menu principal.",
+    "08_ATUALIZACAO": "Intervalos em segundos. Mínimo de 5 e máximo de 3600.",
+    "ajuda_atualizacao": {
+      "ao_abrir": "1 fixo. Consulta ao iniciar.",
+      "login_segundos": "Tempo entre consultas na seleção de servidor.",
+      "principal_segundos": "Tempo entre consultas no menu principal.",
+      "durante_reproducao": "0 fixo. Sem consultas do JSON no player."
+    },
+    "ajuda_versao": "Formato compatível com a V4. Mantenha o valor 1.",
+    "texto_servidor": "Substitui o rodapé principal apenas nesta conta. Vazio usa o padrão. Não altera o login.",
+    "modelo": "Preencha antes de publicar. Não publique senhas privadas.",
+    "transparencia": "Somente no menu principal. 0 = fundo sólido, 100 = fundo transparente. Artes com texto integrado mantêm visibilidade mínima.",
+    "cor_botoes": "1 a 10 comuns e 11 a 20 metálicas, na mesma ordem. Preto, cinza, verde, azul, vermelho, laranja, rosa, amarelo, roxo e turquesa.",
+    "radios": "Lista de estações. Use ativo 1 ou 0, nome, link direto de áudio HTTP ou HTTPS e logo opcional por URL. Prefira HTTPS.",
+    "informacoes": "Ativo 1 mostra o botão e 0 oculta. Preencha texto, imagem com link PNG ou ambos. OK fecha o aviso."
+  },
 
+  "_secao_01": "────────  SERVIDORES  ────────",
+  "servidores": [
+    {
+      "id": "srv01",
+      "ativo": 1,
+      "sigla": "sp",
+      "nome": "Super",
+      "dns": "http:\/\/gov77.top",
+      "texto_servidor": "",
+      "mensagem_bloqueio": "Disponível apenas para planos pagos."
+    },
+    {
+      "id": "srv02",
+      "ativo": 1,
+      "sigla": "cl",
+      "nome": "Click",
+      "dns": "http:\/\/masterminds.cfd",
+      "texto_servidor": ""
+    },
+    {
+      "id": "srv03",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": "",
+      "texto_servidor": ""
+    },
+    {
+      "id": "srv04",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": "",
+      "texto_servidor": ""
+    },
+    {
+      "id": "srv05",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": "",
+      "texto_servidor": ""
+    },
+    {
+      "id": "srv06",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": "",
+      "texto_servidor": ""
+    },
+    {
+      "id": "srv07",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": "",
+      "texto_servidor": ""
+    },
+    {
+      "id": "srv08",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": "",
+      "texto_servidor": ""
+    },
+    {
+      "id": "srv09",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": "",
+      "texto_servidor": ""
+    },
+    {
+      "id": "srv10",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": "",
+      "texto_servidor": ""
+    },
+    {
+      "id": "srv11",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": "",
+      "texto_servidor": ""
+    },
+    {
+      "id": "srv12",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": "",
+      "texto_servidor": ""
+    },
+    {
+      "id": "srv13",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": "",
+      "texto_servidor": ""
+    },
+    {
+      "id": "srv14",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": "",
+      "texto_servidor": ""
+    },
+    {
+      "id": "srv15",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": "",
+      "texto_servidor": ""
+    },
+    {
+      "id": "srv16",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": "",
+      "texto_servidor": ""
+    },
+    {
+      "id": "srv17",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": "",
+      "texto_servidor": ""
+    },
+    {
+      "id": "srv18",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": "",
+      "texto_servidor": ""
+    },
+    {
+      "id": "srv19",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": "",
+      "texto_servidor": ""
+    },
+    {
+      "id": "srv20",
+      "ativo": 0,
+      "sigla": "",
+      "nome": "",
+      "dns": "",
+      "texto_servidor": ""
+    }
+  ],
+
+  "_secao_02": "────────  ACESSOS GRÁTIS  ────────",
+  "acessos_gratis": [
+    {
+      "id": "teste1",
+      "ativo": 1,
+      "nome_botao": "Grátis 1",
+      "dns": "http:\/\/masterminds.cfd",
+      "usuario": "47850414",
+      "senha": "33202092",
+      "texto_servidor": "Servidor Gratuito, pode travar ou ficar sem sinal em qualquer momento!",
+      "mensagem_bloqueio": "Disponível apenas para planos pagos.",
+      "bloquear_canais": 0
+    },
+    {
+      "id": "teste2",
+      "ativo": 1,
+      "nome_botao": "Grátis 2",
+      "dns": "http:\/\/gisa.conexao.sbs",
+      "usuario": "361603441",
+      "senha": "862982659",
+      "texto_servidor": "Servidor Gratuito, pode travar ou ficar sem sinal em qualquer momento!",
+      "mensagem_bloqueio": "Disponível apenas para planos pagos."
+    },
+    {
+      "id": "teste3",
+      "ativo": 0,
+      "nome_botao": "",
+      "dns": "",
+      "usuario": "",
+      "senha": "",
+      "texto_servidor": ""
+    }
+  ],
+
+  "_secao_03": "────────  IMAGENS  ────────",
+  "imagens": {
+    "fundo_login": {
+      "url": "https:\/\/i.ibb.co\/8LwtzBbP\/f349fa4c155e.png",
+      "ajuste": 2
+    },
+    "fundo_principal": {
+      "url": "https:\/\/i.ibb.co\/8LwtzBbP\/f349fa4c155e.png",
+      "ajuste": 2
+    },
+    "logo": {
+      "url": "https:\/\/i.ibb.co\/fGp1ps1T\/35939b86c4f1.png",
+      "ajuste": 1
+    },
+    "imagem_login_direita": {
+      "url": "https:\/\/i.ibb.co\/SDVgFnBz\/ee8b34fe375f.gif",
+      "ajuste": 1
+    },
+    "fundo_canais": {
+      "url": "",
+      "ajuste": 2
+    },
+    "fundo_filmes": {
+      "url": "",
+      "ajuste": 2
+    },
+    "fundo_series": {
+      "url": "",
+      "ajuste": 2
+    },
+    "suporte": {
+      "url": "",
+      "ajuste": 1
+    },
+    "gratis_1": {
+      "url": "",
+      "ajuste": 1
+    },
+    "gratis_2": {
+      "url": "",
+      "ajuste": 1
+    },
+    "gratis_3": {
+      "url": "",
+      "ajuste": 1
+    },
+    "ads": {
+      "url": "https:\/\/i.ibb.co\/SDVgFnBz\/ee8b34fe375f.gif",
+      "ajuste": 1
+    },
+    "fundo_carregamento": {
+      "url": "https:\/\/i.ibb.co\/8LwtzBbP\/f349fa4c155e.png",
+      "ajuste": 2
+    }
+  },
+
+  "_secao_04": "────────  RODAPÉS  ────────",
+  "rodapes": {
+    "login": "Escolha o servidor!",
+    "principal": ""
+  },
+
+  "_secao_05": "────────  TEXTO DO LOGIN  ────────",
+  "textos": {
+    "login_direita": "Bem Vindo!"
+  },
+
+  "_secao_06": "────────  SUPORTE  ────────",
+  "suporte": {
+    "ativo_login": 1,
+    "ativo_principal": 1,
+    "nome_botao": "Suporte",
+    "telefone": "Não disponivel no momento!"
+  },
+
+  "_secao_07": "────────  TEMA  ────────",
+  "tema": 7,
+
+  "_secao_08": "────────  BOTÕES  ────────",
+
+  "_secao_09": "────────  ATUALIZAÇÃO  ────────",
+  "atualizacao": {
+    "ao_abrir": 1,
+    "login_segundos": 10,
+    "principal_segundos": 20,
+    "durante_reproducao": 0
+  },
+
+  "_secao_10": "────────  FORMATO  ────────",
+  "versao": 1,
+  "transparencia": 50,
+  "cor_botoes": 13,
+
+  "_secao_11": "────────  RÁDIOS  ────────",
+  "radios": [
+    {
+      "ativo": 1,
+      "nome": "Antena 1",
+      "link": "https:\/\/antenaone.crossradio.com.br:443\/stream\/9"
+    },
+    {
+      "ativo": 1,
+      "nome": "Top FM",
+      "link": "https:\/\/ice.fabricahost.com.br:443\/topfm1041sp"
+    }
+  ],
+
+  "_secao_12": "────────  INFORMAÇÕES  ────────",
+  "informacoes": {
+    "ativo": 1,
+    "texto": "teste",
+    "imagem": ""
+  }
+}
