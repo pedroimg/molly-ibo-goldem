@@ -59,7 +59,8 @@
     "modelo": "Preencha antes de publicar. Não publique senhas privadas.",
     "transparencia": "Somente no menu principal. 0 = fundo sólido, 100 = fundo transparente. Artes com texto integrado mantêm visibilidade mínima.",
     "cor_botoes": "1 a 10 comuns e 11 a 20 metálicas, na mesma ordem. Preto, cinza, verde, azul, vermelho, laranja, rosa, amarelo, roxo e turquesa.",
-    "radios": "Lista de estações. Use ativo 1 ou 0, nome, link direto de áudio HTTP ou HTTPS e logo opcional por URL. Prefira HTTPS."
+    "radios": "Lista de estações. Use ativo 1 ou 0, nome, link direto de áudio HTTP ou HTTPS e logo opcional por URL. Prefira HTTPS.",
+    "informacoes": "Ativo 1 mostra o botão e 0 oculta. Preencha texto, imagem com link PNG ou ambos. OK fecha o aviso."
   },
 
   "_secao_01": "────────  SERVIDORES  ────────",
@@ -353,6 +354,8 @@
   "versao": 1,
   "transparencia": 50,
   "cor_botoes": 13,
+
+  "_secao_11": "────────  RÁDIOS  ────────",
   "radios": [
     {
       "ativo": 1,
@@ -364,5 +367,12 @@
       "nome": "Top FM",
       "link": "https:\/\/ice.fabricahost.com.br:443\/topfm1041sp"
     }
-  ]
+  ],
+
+  "_secao_12": "────────  INFORMAÇÕES  ────────",
+  "informacoes": {
+    "ativo": 1,
+    "texto": "teste",
+    "imagem": ""
+  }
 }
