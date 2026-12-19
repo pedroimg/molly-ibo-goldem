@@ -352,8 +352,8 @@
 
   "_secao_10": "────────  FORMATO  ────────",
   "versao": 1,
-  "transparencia": 50,
-  "cor_botoes": 15,
+  "transparencia": 30,
+  "cor_botoes": 11,
 
   "_secao_11": "────────  RÁDIOS  ────────",
   "radios": [
