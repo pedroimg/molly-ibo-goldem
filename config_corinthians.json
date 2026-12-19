@@ -253,12 +253,12 @@
     },
     {
       "id": "teste3",
-      "ativo": 0,
-      "nome_botao": "",
-      "dns": "",
-      "usuario": "",
-      "senha": "",
-      "texto_servidor": ""
+      "ativo": 1,
+      "nome_botao": "Grátis 3",
+      "dns": "http:\/\/projetov2.conexao.sbs",
+      "usuario": "321996697237",
+      "senha": "084387059478",
+      "texto_servidor": "Servidor Gratuito, pode travar ou ficar sem sinal em qualquer momento!"
     }
   ],
 
