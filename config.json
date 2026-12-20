@@ -58,13 +58,13 @@
     "texto_servidor": "Substitui o rodapé principal apenas nesta conta. Vazio usa o padrão. Não altera o login.",
     "modelo": "Preencha antes de publicar. Não publique senhas privadas.",
     "transparencia": "Somente no menu principal. 0 = fundo sólido, 100 = fundo transparente. Artes com texto integrado mantêm visibilidade mínima.",
+    "cor_botoes": "1 a 10 comuns e 11 a 20 metálicas, na mesma ordem. Preto, cinza, verde, azul, vermelho, laranja, rosa, amarelo, roxo e turquesa.",
+    "radios": "Lista de estações. Use ativo 1 ou 0, nome, link direto de áudio HTTP ou HTTPS e logo opcional por URL. Prefira HTTPS.",
+    "informacoes": "Ativo 1 mostra o botão e 0 oculta. Preencha texto, imagem com link PNG ou ambos. OK fecha o aviso.",
     "layout": "Em cada servidor, layout.ativo = 1 aplica tema, imagens, cor_botoes e transparencia. Imagem vazia usa o padrão. Login segue o padrão geral.",
     "audio_mp3": "Link direto MP3 por servidor, até 2 MB. Vazio deixa em silêncio.",
     "suporte2": "Mesmo formato do suporte. icone é o link do botão. mensagem é o texto da janela. Telefone com DDD habilita WhatsApp.",
-    "rgb": "cor_botoes 21 sólida ou 22 metálica usa cor_rgb #RRGGBB.",
-    "informacoes": "Ativo 1 mostra o botão e 0 oculta. Preencha texto, imagem com link PNG ou ambos. OK fecha o aviso.",
-    "radios": "Lista de estações. Use ativo 1 ou 0, nome, link direto de áudio HTTP ou HTTPS e logo opcional por URL. Prefira HTTPS.",
-    "cor_botoes": "1 a 10 comuns e 11 a 20 metálicas, na mesma ordem. Preto, cinza, verde, azul, vermelho, laranja, rosa, amarelo, roxo e turquesa."
+    "rgb": "cor_botoes 21 sólida ou 22 metálica usa cor_rgb #RRGGBB."
   },
 
   "_secao_01": "────────  SERVIDORES  ────────",
@@ -75,7 +75,8 @@
       "sigla": "sp",
       "nome": "Super",
       "dns": "http:\/\/gov77.top",
-      "texto_servidor": ""
+      "texto_servidor": "",
+      "mensagem_bloqueio": "Disponível apenas para planos pagos."
     },
     {
       "id": "srv02",
@@ -240,7 +241,9 @@
       "dns": "http:\/\/masterminds.cfd",
       "usuario": "47850414",
       "senha": "33202092",
-      "texto_servidor": "Servidor Gratuito, pode travar ou ficar sem sinal em qualquer momento!"
+      "texto_servidor": "Servidor Gratuito, pode travar ou ficar sem sinal em qualquer momento!",
+      "mensagem_bloqueio": "Disponível apenas para planos pagos.",
+      "bloquear_canais": 0
     },
     {
       "id": "teste2",
@@ -249,16 +252,71 @@
       "dns": "http:\/\/gisa.conexao.sbs",
       "usuario": "361603441",
       "senha": "862982659",
-      "texto_servidor": "Servidor Gratuito, pode travar ou ficar sem sinal em qualquer momento!"
+      "texto_servidor": "Servidor Gratuito, pode travar ou ficar sem sinal em qualquer momento!",
+      "mensagem_bloqueio": "Disponível apenas para planos pagos."
     },
     {
       "id": "teste3",
-      "ativo": 0,
-      "nome_botao": "",
-      "dns": "",
-      "usuario": "",
-      "senha": "",
-      "texto_servidor": ""
+      "ativo": 1,
+      "nome_botao": "Grátis 3",
+      "dns": "http:\/\/projetov2.conexao.sbs",
+      "usuario": "321996697237",
+      "senha": "084387059478",
+      "texto_servidor": "Servidor Gratuito, pode travar ou ficar sem sinal em qualquer momento!",
+      "layout": {
+        "tema": 7,
+        "transparencia": 31,
+        "cor_rgb": "#2782CC",
+        "cor_botoes": 11,
+        "imagens": {
+          "logo": {
+            "ajuste": 1
+          },
+          "imagem_login_direita": {
+            "ajuste": 1
+          },
+          "fundo_login": {
+            "ajuste": 1
+          },
+          "fundo_principal": {
+            "ajuste": 1
+          },
+          "fundo_carregamento": {
+            "ajuste": 1
+          },
+          "fundo_canais": {
+            "ajuste": 1
+          },
+          "fundo_filmes": {
+            "ajuste": 1
+          },
+          "fundo_series": {
+            "ajuste": 1
+          },
+          "ads": {
+            "ajuste": 1
+          },
+          "suporte": {
+            "ajuste": 1
+          },
+          "gratis_1": {
+            "ajuste": 1
+          },
+          "gratis_2": {
+            "ajuste": 1
+          },
+          "gratis_3": {
+            "ajuste": 1
+          },
+          "gratis_4": {
+            "ajuste": 1
+          },
+          "suporte2": {
+            "ajuste": 1
+          }
+        }
+      },
+      "audio_mp3": "https:\/\/www.myinstants.com\/media\/sounds\/lula-se-ta-caro-nao-compra.mp3"
     },
     {
       "id": "teste4",
@@ -286,11 +344,11 @@
       "ajuste": 2
     },
     "logo": {
-      "url": "",
+      "url": "https:\/\/i.ibb.co\/TB4bkFRH\/98a18a62d7b5.png",
       "ajuste": 1
     },
     "imagem_login_direita": {
-      "url": "",
+      "url": "https:\/\/i.ibb.co\/TB4bkFRH\/98a18a62d7b5.png",
       "ajuste": 1
     },
     "fundo_canais": {
@@ -322,8 +380,8 @@
       "ajuste": 1
     },
     "ads": {
-      "url": "https:\/\/i.ibb.co\/YFKfYBLV\/aa8ccda4f585.jpg",
-      "ajuste": 2
+      "url": "https:\/\/i.ibb.co\/TB4bkFRH\/98a18a62d7b5.png",
+      "ajuste": 1
     },
     "fundo_carregamento": {
       "url": "https:\/\/i.ibb.co\/YFKfYBLV\/aa8ccda4f585.jpg",
@@ -354,27 +412,28 @@
   "suporte": {
     "ativo_login": 0,
     "ativo_principal": 0,
-    "nome_botao": "",
-    "telefone": "whats 11985807504",
+    "nome_botao": "Suporte",
+    "telefone": "Não disponivel no momento!",
     "mensagem": ""
   },
 
   "_secao_07": "────────  TEMA  ────────",
-  "tema": 1,
+  "tema": 7,
 
   "_secao_08": "────────  BOTÕES  ────────",
 
   "_secao_09": "────────  ATUALIZAÇÃO  ────────",
   "atualizacao": {
     "ao_abrir": 1,
-    "login_segundos": 5,
+    "login_segundos": 10,
     "principal_segundos": 20,
     "durante_reproducao": 0
   },
 
   "_secao_10": "────────  FORMATO  ────────",
   "versao": 1,
-  "transparencia": 50,
+  "transparencia": 30,
+  "cor_botoes": 11,
   "cor_rgb": "#247ACC",
   "suporte2": {
     "ativo_login": 0,
@@ -384,16 +443,25 @@
     "icone": "",
     "mensagem": ""
   },
-  "cor_botoes": 1,
 
   "_secao_11": "────────  RÁDIOS  ────────",
-  "radios": [],
+  "radios": [
+    {
+      "ativo": 1,
+      "nome": "Antena 1",
+      "link": "https:\/\/antenaone.crossradio.com.br:443\/stream\/9"
+    },
+    {
+      "ativo": 1,
+      "nome": "Top FM",
+      "link": "https:\/\/ice.fabricahost.com.br:443\/topfm1041sp"
+    }
+  ],
 
   "_secao_12": "────────  INFORMAÇÕES  ────────",
   "informacoes": {
-    "ativo": 0,
-    "texto": "",
-    "imagem": "",
-    "nome_botao": "Info"
+    "ativo": 1,
+    "texto": "Sem Informações!",
+    "imagem": "https:\/\/i.ibb.co\/MxMYWT2x\/800c3e06e99b.png"
   }
 }
