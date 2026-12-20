@@ -8,7 +8,7 @@
       "nome": "Nome no cartão da conta.",
       "dns": "Endereço do servidor, por exemplo https:\/\/tv.example.org:443, sem \/get.php. Prefira HTTPS."
     },
-    "02_ACESSOS_GRATIS": "Até três botões. Dados públicos. Use apenas contas de demonstração destinadas ao público.",
+    "02_ACESSOS_GRATIS": "Quatro espaços iniciais. Adicione outros na aba Grátis. Use apenas contas públicas de demonstração.",
     "ajuda_gratis": {
       "id": "Identificador fixo do teste.",
       "ativo": "1 mostra e 0 oculta. Ocultar não revoga o acesso no servidor.",
@@ -60,7 +60,11 @@
     "transparencia": "Somente no menu principal. 0 = fundo sólido, 100 = fundo transparente. Artes com texto integrado mantêm visibilidade mínima.",
     "cor_botoes": "1 a 10 comuns e 11 a 20 metálicas, na mesma ordem. Preto, cinza, verde, azul, vermelho, laranja, rosa, amarelo, roxo e turquesa.",
     "radios": "Lista de estações. Use ativo 1 ou 0, nome, link direto de áudio HTTP ou HTTPS e logo opcional por URL. Prefira HTTPS.",
-    "informacoes": "Ativo 1 mostra o botão e 0 oculta. Preencha texto, imagem com link PNG ou ambos. OK fecha o aviso."
+    "informacoes": "Ativo 1 mostra o botão e 0 oculta. Preencha texto, imagem com link PNG ou ambos. OK fecha o aviso.",
+    "layout": "Em cada servidor, layout.ativo = 1 aplica tema, imagens, cor_botoes e transparencia. Imagem vazia usa o padrão. Login segue o padrão geral.",
+    "audio_mp3": "Link direto MP3 por servidor, até 2 MB. Vazio deixa em silêncio.",
+    "suporte2": "Mesmo formato do suporte. icone é o link do botão. mensagem é o texto da janela. Telefone com DDD habilita WhatsApp.",
+    "rgb": "cor_botoes 21 sólida ou 22 metálica usa cor_rgb #RRGGBB."
   },
 
   "_secao_01": "────────  SERVIDORES  ────────",
@@ -259,6 +263,19 @@
       "usuario": "321996697237",
       "senha": "084387059478",
       "texto_servidor": "Servidor Gratuito, pode travar ou ficar sem sinal em qualquer momento!"
+    },
+    {
+      "id": "teste4",
+      "ativo": 0,
+      "nome_botao": "",
+      "dns": "",
+      "usuario": "",
+      "senha": "",
+      "texto_servidor": "",
+      "audio_mp3": "",
+      "layout": {
+        "ativo": 0
+      }
     }
   ],
 
@@ -315,6 +332,14 @@
     "fundo_carregamento": {
       "url": "https:\/\/i.ibb.co\/DfnhdBJb\/9452e53250be.jpg",
       "ajuste": 2
+    },
+    "gratis_4": {
+      "url": "",
+      "ajuste": 1
+    },
+    "suporte2": {
+      "url": "",
+      "ajuste": 1
     }
   },
 
@@ -334,7 +359,8 @@
     "ativo_login": 1,
     "ativo_principal": 1,
     "nome_botao": "Suporte",
-    "telefone": "Não disponivel no momento!"
+    "telefone": "Não disponivel no momento!",
+    "mensagem": ""
   },
 
   "_secao_07": "────────  TEMA  ────────",
@@ -354,6 +380,15 @@
   "versao": 1,
   "transparencia": 30,
   "cor_botoes": 11,
+  "cor_rgb": "#247ACC",
+  "suporte2": {
+    "ativo_login": 0,
+    "ativo_principal": 0,
+    "nome_botao": "Suporte 2",
+    "telefone": "",
+    "icone": "",
+    "mensagem": ""
+  },
 
   "_secao_11": "────────  RÁDIOS  ────────",
   "radios": [
