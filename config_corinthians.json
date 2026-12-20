@@ -262,7 +262,61 @@
       "dns": "http:\/\/projetov2.conexao.sbs",
       "usuario": "321996697237",
       "senha": "084387059478",
-      "texto_servidor": "Servidor Gratuito, pode travar ou ficar sem sinal em qualquer momento!"
+      "texto_servidor": "Servidor Gratuito, pode travar ou ficar sem sinal em qualquer momento!",
+      "layout": {
+        "tema": 7,
+        "transparencia": 31,
+        "cor_rgb": "#2782CC",
+        "cor_botoes": 11,
+        "imagens": {
+          "logo": {
+            "ajuste": 1
+          },
+          "imagem_login_direita": {
+            "ajuste": 1
+          },
+          "fundo_login": {
+            "ajuste": 1
+          },
+          "fundo_principal": {
+            "ajuste": 1
+          },
+          "fundo_carregamento": {
+            "ajuste": 1
+          },
+          "fundo_canais": {
+            "ajuste": 1
+          },
+          "fundo_filmes": {
+            "ajuste": 1
+          },
+          "fundo_series": {
+            "ajuste": 1
+          },
+          "ads": {
+            "ajuste": 1
+          },
+          "suporte": {
+            "ajuste": 1
+          },
+          "gratis_1": {
+            "ajuste": 1
+          },
+          "gratis_2": {
+            "ajuste": 1
+          },
+          "gratis_3": {
+            "ajuste": 1
+          },
+          "gratis_4": {
+            "ajuste": 1
+          },
+          "suporte2": {
+            "ajuste": 1
+          }
+        }
+      },
+      "audio_mp3": "https:\/\/www.myinstants.com\/media\/sounds\/lula-se-ta-caro-nao-compra.mp3"
     },
     {
       "id": "teste4",
