@@ -8,7 +8,7 @@
       "nome": "Nome no cartão da conta.",
       "dns": "Endereço do servidor, por exemplo https:\/\/tv.example.org:443, sem \/get.php. Prefira HTTPS."
     },
-    "02_ACESSOS_GRATIS": "Até três botões. Dados públicos. Use apenas contas de demonstração destinadas ao público.",
+    "02_ACESSOS_GRATIS": "Quatro espaços iniciais. Adicione outros na aba Grátis. Use apenas contas públicas de demonstração.",
     "ajuda_gratis": {
       "id": "Identificador fixo do teste.",
       "ativo": "1 mostra e 0 oculta. Ocultar não revoga o acesso no servidor.",
@@ -57,7 +57,14 @@
     "ajuda_versao": "Formato compatível com a V4. Mantenha o valor 1.",
     "texto_servidor": "Substitui o rodapé principal apenas nesta conta. Vazio usa o padrão. Não altera o login.",
     "modelo": "Preencha antes de publicar. Não publique senhas privadas.",
-    "transparencia": "Somente no menu principal. 0 = fundo sólido, 100 = fundo transparente. Artes com texto integrado mantêm visibilidade mínima."
+    "transparencia": "Somente no menu principal. 0 = fundo sólido, 100 = fundo transparente. Artes com texto integrado mantêm visibilidade mínima.",
+    "layout": "Em cada servidor, layout.ativo = 1 aplica tema, imagens, cor_botoes e transparencia. Imagem vazia usa o padrão. Login segue o padrão geral.",
+    "audio_mp3": "Link direto MP3 por servidor, até 2 MB. Vazio deixa em silêncio.",
+    "suporte2": "Mesmo formato do suporte. icone é o link do botão. mensagem é o texto da janela. Telefone com DDD habilita WhatsApp.",
+    "rgb": "cor_botoes 21 sólida ou 22 metálica usa cor_rgb #RRGGBB.",
+    "informacoes": "Ativo 1 mostra o botão e 0 oculta. Preencha texto, imagem com link PNG ou ambos. OK fecha o aviso.",
+    "radios": "Lista de estações. Use ativo 1 ou 0, nome, link direto de áudio HTTP ou HTTPS e logo opcional por URL. Prefira HTTPS.",
+    "cor_botoes": "1 a 10 comuns e 11 a 20 metálicas, na mesma ordem. Preto, cinza, verde, azul, vermelho, laranja, rosa, amarelo, roxo e turquesa."
   },
 
   "_secao_01": "────────  SERVIDORES  ────────",
@@ -252,6 +259,19 @@
       "usuario": "",
       "senha": "",
       "texto_servidor": ""
+    },
+    {
+      "id": "teste4",
+      "ativo": 0,
+      "nome_botao": "",
+      "dns": "",
+      "usuario": "",
+      "senha": "",
+      "texto_servidor": "",
+      "audio_mp3": "",
+      "layout": {
+        "ativo": 0
+      }
     }
   ],
 
@@ -308,6 +328,14 @@
     "fundo_carregamento": {
       "url": "https:\/\/i.ibb.co\/YFKfYBLV\/aa8ccda4f585.jpg",
       "ajuste": 2
+    },
+    "gratis_4": {
+      "url": "",
+      "ajuste": 1
+    },
+    "suporte2": {
+      "url": "",
+      "ajuste": 1
     }
   },
 
@@ -327,7 +355,8 @@
     "ativo_login": 0,
     "ativo_principal": 0,
     "nome_botao": "",
-    "telefone": "whats 11985807504"
+    "telefone": "whats 11985807504",
+    "mensagem": ""
   },
 
   "_secao_07": "────────  TEMA  ────────",
@@ -345,5 +374,26 @@
 
   "_secao_10": "────────  FORMATO  ────────",
   "versao": 1,
-  "transparencia": 50
+  "transparencia": 50,
+  "cor_rgb": "#247ACC",
+  "suporte2": {
+    "ativo_login": 0,
+    "ativo_principal": 0,
+    "nome_botao": "Suporte 2",
+    "telefone": "",
+    "icone": "",
+    "mensagem": ""
+  },
+  "cor_botoes": 1,
+
+  "_secao_11": "────────  RÁDIOS  ────────",
+  "radios": [],
+
+  "_secao_12": "────────  INFORMAÇÕES  ────────",
+  "informacoes": {
+    "ativo": 0,
+    "texto": "",
+    "imagem": "",
+    "nome_botao": "Info"
+  }
 }
