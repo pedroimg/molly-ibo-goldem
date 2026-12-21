@@ -46,7 +46,7 @@
       "nome_botao": "Texto do botão e título da janela.",
       "telefone": "Contato com DDD. A imagem fica em imagens → suporte."
     },
-    "07_TEMA": "Escolha um número de 1 a 26 para o menu principal.",
+    "07_TEMA": "Escolha 1–5, 7, 9, 10, 14, 15, 18–21, 23, 27–35 ou 37–39. Os temas retirados passam a usar 1.",
     "08_ATUALIZACAO": "Intervalos em segundos. Mínimo de 5 e máximo de 3600.",
     "ajuda_atualizacao": {
       "ao_abrir": "1 fixo. Consulta ao iniciar.",
@@ -64,7 +64,8 @@
     "layout": "Em cada servidor, layout.ativo = 1 aplica tema, imagens, cor_botoes e transparencia. Imagem vazia usa o padrão. Login segue o padrão geral.",
     "audio_mp3": "Link direto MP3 por servidor, até 2 MB. Vazio deixa em silêncio.",
     "suporte2": "Mesmo formato do suporte. icone é o link do botão. mensagem é o texto da janela. Telefone com DDD habilita WhatsApp.",
-    "rgb": "cor_botoes 21 sólida ou 22 metálica usa cor_rgb #RRGGBB."
+    "rgb": "cor_botoes 21 sólida ou 22 metálica usa cor_rgb #RRGGBB.",
+    "ads20": "imagens.ads, ads_2 e ads_3 alternam a cada 8 segundos onde há espaço de ADS. Deixe em branco os links sem uso."
   },
 
   "_secao_01": "────────  SERVIDORES  ────────",
@@ -394,6 +395,14 @@
     "suporte2": {
       "url": "",
       "ajuste": 1
+    },
+    "ads_2": {
+      "url": "",
+      "ajuste": 2
+    },
+    "ads_3": {
+      "url": "",
+      "ajuste": 2
     }
   },
 
@@ -419,7 +428,7 @@
   },
 
   "_secao_07": "────────  TEMA  ────────",
-  "tema": 7,
+  "tema": 28,
 
   "_secao_08": "────────  BOTÕES  ────────",
 
