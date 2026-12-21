@@ -456,6 +456,16 @@
       "ativo": 1,
       "nome": "Top FM",
       "link": "https:\/\/ice.fabricahost.com.br:443\/topfm1041sp"
+    },
+    {
+      "ativo": 1,
+      "nome": "Rádio Elvis",
+      "link": "http:\/\/94.23.159.187:9978\/stream?type=http&nocache=50043"
+    },
+    {
+      "ativo": 1,
+      "nome": "Rádio Live Mix",
+      "link": "https:\/\/centova.euroti.com.br:20067\/stream"
     }
   ],
 
