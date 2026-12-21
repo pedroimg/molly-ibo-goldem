@@ -46,7 +46,7 @@
       "nome_botao": "Texto do botão e título da janela.",
       "telefone": "Contato com DDD. A imagem fica em imagens → suporte."
     },
-    "07_TEMA": "Escolha 1–5, 7, 9, 10, 14, 15, 18–21, 23, 27–35 ou 37–39. Os temas retirados passam a usar 1.",
+    "07_TEMA": "Escolha um número de 1 a 26 para o menu principal.",
     "08_ATUALIZACAO": "Intervalos em segundos. Mínimo de 5 e máximo de 3600.",
     "ajuda_atualizacao": {
       "ao_abrir": "1 fixo. Consulta ao iniciar.",
@@ -64,8 +64,7 @@
     "layout": "Em cada servidor, layout.ativo = 1 aplica tema, imagens, cor_botoes e transparencia. Imagem vazia usa o padrão. Login segue o padrão geral.",
     "audio_mp3": "Link direto MP3 por servidor, até 2 MB. Vazio deixa em silêncio.",
     "suporte2": "Mesmo formato do suporte. icone é o link do botão. mensagem é o texto da janela. Telefone com DDD habilita WhatsApp.",
-    "rgb": "cor_botoes 21 sólida ou 22 metálica usa cor_rgb #RRGGBB.",
-    "ads20": "imagens.ads, ads_2 e ads_3 alternam a cada 8 segundos onde há espaço de ADS. Deixe em branco os links sem uso."
+    "rgb": "cor_botoes 21 sólida ou 22 metálica usa cor_rgb #RRGGBB."
   },
 
   "_secao_01": "────────  SERVIDORES  ────────",
@@ -337,19 +336,19 @@
   "_secao_03": "────────  IMAGENS  ────────",
   "imagens": {
     "fundo_login": {
-      "url": "https:\/\/i.ibb.co\/9kw4dRpq\/91059edb74e2.png",
+      "url": "https:\/\/i.ibb.co\/DfnhdBJb\/9452e53250be.jpg",
       "ajuste": 2
     },
     "fundo_principal": {
-      "url": "https:\/\/i.ibb.co\/9kw4dRpq\/91059edb74e2.png",
+      "url": "https:\/\/i.ibb.co\/DfnhdBJb\/9452e53250be.jpg",
       "ajuste": 2
     },
     "logo": {
-      "url": "https:\/\/i.ibb.co\/TB4bkFRH\/98a18a62d7b5.png",
+      "url": "https:\/\/i.ibb.co\/MxMYWT2x\/800c3e06e99b.png",
       "ajuste": 1
     },
     "imagem_login_direita": {
-      "url": "https:\/\/i.ibb.co\/TB4bkFRH\/98a18a62d7b5.png",
+      "url": "https:\/\/i.ibb.co\/MxMYWT2x\/800c3e06e99b.png",
       "ajuste": 1
     },
     "fundo_canais": {
@@ -381,11 +380,11 @@
       "ajuste": 1
     },
     "ads": {
-      "url": "https:\/\/i.ibb.co\/TB4bkFRH\/98a18a62d7b5.png",
+      "url": "https:\/\/i.ibb.co\/MxMYWT2x\/800c3e06e99b.png",
       "ajuste": 1
     },
     "fundo_carregamento": {
-      "url": "https:\/\/i.ibb.co\/9kw4dRpq\/91059edb74e2.png",
+      "url": "https:\/\/i.ibb.co\/DfnhdBJb\/9452e53250be.jpg",
       "ajuste": 2
     },
     "gratis_4": {
@@ -395,14 +394,6 @@
     "suporte2": {
       "url": "",
       "ajuste": 1
-    },
-    "ads_2": {
-      "url": "",
-      "ajuste": 2
-    },
-    "ads_3": {
-      "url": "",
-      "ajuste": 2
     }
   },
 
@@ -419,16 +410,15 @@
 
   "_secao_06": "────────  SUPORTE  ────────",
   "suporte": {
-    "ativo_login": 1,
-    "ativo_principal": 1,
+    "ativo_login": 0,
+    "ativo_principal": 0,
     "nome_botao": "Suporte",
-    "telefone": "",
-    "mensagem": "Não disponível no momento!",
-    "icone": "https:\/\/i.ibb.co\/TB4bkFRH\/98a18a62d7b5.png"
+    "telefone": "Não disponivel no momento!",
+    "mensagem": ""
   },
 
   "_secao_07": "────────  TEMA  ────────",
-  "tema": 29,
+  "tema": 7,
 
   "_secao_08": "────────  BOTÕES  ────────",
 
@@ -442,16 +432,16 @@
 
   "_secao_10": "────────  FORMATO  ────────",
   "versao": 1,
-  "transparencia": 50,
-  "cor_botoes": 14,
+  "transparencia": 30,
+  "cor_botoes": 11,
   "cor_rgb": "#247ACC",
   "suporte2": {
     "ativo_login": 0,
-    "ativo_principal": 1,
+    "ativo_principal": 0,
     "nome_botao": "Suporte 2",
     "telefone": "",
-    "icone": "https:\/\/i.ibb.co\/TB4bkFRH\/98a18a62d7b5.png",
-    "mensagem": "Não disponível no momento!"
+    "icone": "",
+    "mensagem": ""
   },
 
   "_secao_11": "────────  RÁDIOS  ────────",
@@ -465,23 +455,13 @@
       "ativo": 1,
       "nome": "Top FM",
       "link": "https:\/\/ice.fabricahost.com.br:443\/topfm1041sp"
-    },
-    {
-      "ativo": 1,
-      "nome": "Rádio Elvis",
-      "link": "http:\/\/94.23.159.187:9978\/stream?type=http&nocache=50043"
-    },
-    {
-      "ativo": 1,
-      "nome": "Rádio Live Mix",
-      "link": "https:\/\/centova.euroti.com.br:20067\/stream"
     }
   ],
 
   "_secao_12": "────────  INFORMAÇÕES  ────────",
   "informacoes": {
     "ativo": 1,
-    "texto": "Sem Informações no momento!",
-    "imagem": "https:\/\/i.ibb.co\/TB4bkFRH\/98a18a62d7b5.png"
+    "texto": "Sem Informações!",
+    "imagem": "https:\/\/i.ibb.co\/MxMYWT2x\/800c3e06e99b.png"
   }
 }
