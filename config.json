@@ -77,7 +77,66 @@
       "nome": "Super",
       "dns": "http:\/\/gov77.top",
       "texto_servidor": "",
-      "mensagem_bloqueio": "Disponível apenas para planos pagos."
+      "mensagem_bloqueio": "Disponível apenas para planos pagos.",
+      "layout": {
+        "tema": 7,
+        "transparencia": 30,
+        "cor_rgb": "#247ACC",
+        "cor_botoes": 14,
+        "imagens": {
+          "logo": {
+            "ajuste": 1
+          },
+          "imagem_login_direita": {
+            "ajuste": 1
+          },
+          "fundo_login": {
+            "ajuste": 1
+          },
+          "fundo_principal": {
+            "ajuste": 1
+          },
+          "fundo_carregamento": {
+            "ajuste": 1
+          },
+          "fundo_canais": {
+            "ajuste": 1
+          },
+          "fundo_filmes": {
+            "ajuste": 1
+          },
+          "fundo_series": {
+            "ajuste": 1
+          },
+          "ads": {
+            "ajuste": 1
+          },
+          "ads_2": {
+            "ajuste": 1
+          },
+          "ads_3": {
+            "ajuste": 1
+          },
+          "suporte": {
+            "ajuste": 1
+          },
+          "gratis_1": {
+            "ajuste": 1
+          },
+          "gratis_2": {
+            "ajuste": 1
+          },
+          "gratis_3": {
+            "ajuste": 1
+          },
+          "gratis_4": {
+            "ajuste": 1
+          },
+          "suporte2": {
+            "ajuste": 1
+          }
+        }
+      }
     },
     {
       "id": "srv02",
@@ -268,7 +327,7 @@
         "tema": 7,
         "transparencia": 31,
         "cor_rgb": "#2782CC",
-        "cor_botoes": 11,
+        "cor_botoes": 22,
         "imagens": {
           "logo": {
             "ajuste": 1
@@ -313,6 +372,12 @@
             "ajuste": 1
           },
           "suporte2": {
+            "ajuste": 1
+          },
+          "ads_2": {
+            "ajuste": 1
+          },
+          "ads_3": {
             "ajuste": 1
           }
         }
@@ -428,7 +493,7 @@
   },
 
   "_secao_07": "────────  TEMA  ────────",
-  "tema": 7,
+  "tema": 30,
 
   "_secao_08": "────────  BOTÕES  ────────",
 
