@@ -136,7 +136,8 @@
             "ajuste": 1
           }
         }
-      }
+      },
+      "audio_mp3": "https:\/\/pedroimg.github.io\/molly-ibo-goldem\/Super.mp3"
     },
     {
       "id": "srv02",
@@ -144,7 +145,8 @@
       "sigla": "cl",
       "nome": "Click",
       "dns": "http:\/\/masterminds.cfd",
-      "texto_servidor": ""
+      "texto_servidor": "",
+      "audio_mp3": "https:\/\/pedroimg.github.io\/molly-ibo-goldem\/Click.mp3"
     },
     {
       "id": "srv03",
