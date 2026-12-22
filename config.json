@@ -419,8 +419,8 @@
 
   "_secao_06": "────────  SUPORTE  ────────",
   "suporte": {
-    "ativo_login": 1,
-    "ativo_principal": 1,
+    "ativo_login": 0,
+    "ativo_principal": 0,
     "nome_botao": "Suporte",
     "telefone": "",
     "mensagem": "Não disponível no momento!",
@@ -447,7 +447,7 @@
   "cor_rgb": "#247ACC",
   "suporte2": {
     "ativo_login": 0,
-    "ativo_principal": 1,
+    "ativo_principal": 0,
     "nome_botao": "Suporte 2",
     "telefone": "",
     "icone": "https:\/\/i.ibb.co\/TB4bkFRH\/98a18a62d7b5.png",
