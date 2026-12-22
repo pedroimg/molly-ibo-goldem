@@ -428,7 +428,7 @@
   },
 
   "_secao_07": "────────  TEMA  ────────",
-  "tema": 34,
+  "tema": 33,
 
   "_secao_08": "────────  BOTÕES  ────────",
 
@@ -443,7 +443,7 @@
   "_secao_10": "────────  FORMATO  ────────",
   "versao": 1,
   "transparencia": 50,
-  "cor_botoes": 15,
+  "cor_botoes": 14,
   "cor_rgb": "#247ACC",
   "suporte2": {
     "ativo_login": 0,
