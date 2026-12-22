@@ -46,7 +46,7 @@
       "nome_botao": "Texto do botão e título da janela.",
       "telefone": "Contato com DDD. A imagem fica em imagens → suporte."
     },
-    "07_TEMA": "Escolha 1–5, 7, 9, 10, 14, 15, 18–21, 23, 27–35 ou 37–39. Os temas retirados passam a usar 1.",
+    "07_TEMA": "Escolha 1–5, 7, 9, 10, 14, 15, 18–21, 23, 27–35 ou 37–39. Os temas retirados passam a usar 1. V25: temas 27 a 35 têm cor, fundo principal e ícones fixos; o aplicativo ignora valores de personalização visual no JSON desses temas, inclusive quando houver layout próprio por servidor. Os temas 37 a 39 mantêm personalização.",
     "08_ATUALIZACAO": "Intervalos em segundos. Mínimo de 5 e máximo de 3600.",
     "ajuda_atualizacao": {
       "ao_abrir": "1 fixo. Consulta ao iniciar.",
@@ -61,7 +61,7 @@
     "cor_botoes": "1 a 10 comuns e 11 a 20 metálicas, na mesma ordem. Preto, cinza, verde, azul, vermelho, laranja, rosa, amarelo, roxo e turquesa.",
     "radios": "Lista de estações. Use ativo 1 ou 0, nome, link direto de áudio HTTP ou HTTPS e logo opcional por URL. Prefira HTTPS.",
     "informacoes": "Ativo 1 mostra o botão e 0 oculta. Preencha texto, imagem com link PNG ou ambos. OK fecha o aviso.",
-    "layout": "Em cada servidor, layout.ativo = 1 aplica tema, imagens, cor_botoes e transparencia. Imagem vazia usa o padrão. Login segue o padrão geral.",
+    "layout": "Em cada servidor, layout.ativo = 1 aplica tema, imagens, cor_botoes e transparencia. Imagem vazia usa o padrão. Login segue o padrão geral. REGRA V25: tema 27 a 35 ignora as alterações visuais da tela principal.",
     "audio_mp3": "Link direto MP3 por servidor, até 2 MB. Vazio deixa em silêncio.",
     "suporte2": "Mesmo formato do suporte. icone é o link do botão. mensagem é o texto da janela. Telefone com DDD habilita WhatsApp.",
     "rgb": "cor_botoes 21 sólida ou 22 metálica usa cor_rgb #RRGGBB.",
@@ -498,7 +498,7 @@
   },
 
   "_secao_07": "────────  TEMA  ────────",
-  "tema": 29,
+  "tema": 33,
 
   "_secao_08": "────────  BOTÕES  ────────",
 
