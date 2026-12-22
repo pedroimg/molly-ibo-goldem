@@ -150,11 +150,12 @@
     },
     {
       "id": "srv03",
-      "ativo": 0,
-      "sigla": "",
-      "nome": "",
-      "dns": "",
-      "texto_servidor": ""
+      "ativo": 1,
+      "sigla": "sc",
+      "nome": "Space",
+      "dns": "http:\/\/space9.shop:8880",
+      "texto_servidor": "",
+      "audio_mp3": "https:\/\/pedroimg.github.io\/molly-ibo-goldem\/Space.mp3"
     },
     {
       "id": "srv04",
