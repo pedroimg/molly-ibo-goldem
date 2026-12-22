@@ -314,7 +314,8 @@
       "usuario": "361603441",
       "senha": "862982659",
       "texto_servidor": "Servidor Gratuito, pode travar ou ficar sem sinal em qualquer momento!",
-      "mensagem_bloqueio": "Disponível apenas para planos pagos."
+      "mensagem_bloqueio": "Disponível apenas para planos pagos.",
+      "audio_mp3": "https:\/\/pedroimg.github.io\/molly-ibo-goldem\/Grátis2.mp3"
     },
     {
       "id": "teste3",
