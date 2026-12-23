@@ -489,8 +489,8 @@
 
   "_secao_06": "────────  SUPORTE  ────────",
   "suporte": {
-    "ativo_login": 0,
-    "ativo_principal": 0,
+    "ativo_login": 1,
+    "ativo_principal": 1,
     "nome_botao": "Suporte",
     "telefone": "",
     "mensagem": "Não disponível no momento!",
