@@ -17,7 +17,7 @@
       "usuario": "Usuário público do teste.",
       "senha": "Senha pública do teste. Nunca inclua credenciais particulares."
     },
-    "03_IMAGENS": "Links diretos de PNG ou GIF. URL vazia usa o padrão. Ajuste 1 mostra inteira, 2 preenche com corte, 3 estica.",
+    "03_IMAGENS": "Links diretos de PNG ou GIF. URL vazia usa o padrão. Os ícones aparecem inteiros nos botões da tela principal. Nos fundos, 1 mostra a imagem inteira, 2 preenche com corte e 3 estica.",
     "ajuda_imagens": {
       "logo": "Logo pequeno no topo e nas telas internas. Vazio mantém o logo original.",
       "imagem_login_direita": "Arte independente à direita do login. Use PNG transparente. Ajuste proporcional automático.",
@@ -31,7 +31,10 @@
       "gratis_2": "Imagem do segundo teste.",
       "gratis_3": "Imagem do terceiro teste.",
       "ads": "JPG, PNG ou GIF no espaço original de anúncios. URL vazia oculta.",
-      "fundo_carregamento": "Fundo da GIF após Entrar. Vazio usa o principal, depois o login."
+      "fundo_carregamento": "Fundo da GIF após Entrar. Vazio usa o principal, depois o login.",
+      "icone_canais": "Ícone do botão Canais na tela principal. Use o link direto de um PNG transparente. O link vazio mantém o padrão.",
+      "icone_filmes": "Ícone do botão Filmes na tela principal. Use o link direto de um PNG transparente. O link vazio mantém o padrão.",
+      "icone_series": "Ícone do botão Séries na tela principal. Use o link direto de um PNG transparente. O link vazio mantém o padrão."
     },
     "04_RODAPES": "Deixe vazio para não exibir o texto. Configurações independentes.",
     "ajuda_rodapes": {
@@ -46,7 +49,7 @@
       "nome_botao": "Texto do botão e título da janela.",
       "telefone": "Contato com DDD. A imagem fica em imagens → suporte."
     },
-    "07_TEMA": "Escolha um número de 1 a 26 para o menu principal.",
+    "07_TEMA": "Escolha 1–5, 7, 9, 10, 14, 15, 18–21, 23, 27–35 ou 37–39. Os temas retirados passam a usar 1.",
     "08_ATUALIZACAO": "Intervalos em segundos. Mínimo de 5 e máximo de 3600.",
     "ajuda_atualizacao": {
       "ao_abrir": "1 fixo. Consulta ao iniciar.",
@@ -64,7 +67,8 @@
     "layout": "Em cada servidor, layout.ativo = 1 aplica tema, imagens, cor_botoes e transparencia. Imagem vazia usa o padrão. Login segue o padrão geral.",
     "audio_mp3": "Link direto MP3 por servidor, até 2 MB. Vazio deixa em silêncio.",
     "suporte2": "Mesmo formato do suporte. icone é o link do botão. mensagem é o texto da janela. Telefone com DDD habilita WhatsApp.",
-    "rgb": "cor_botoes 21 sólida ou 22 metálica usa cor_rgb #RRGGBB."
+    "rgb": "cor_botoes 21 sólida ou 22 metálica usa cor_rgb #RRGGBB.",
+    "ads20": "imagens.ads, ads_2 e ads_3 alternam a cada 8 segundos onde há espaço de ADS. Deixe em branco os links sem uso."
   },
 
   "_secao_01": "────────  SERVIDORES  ────────",
@@ -394,6 +398,26 @@
     "suporte2": {
       "url": "",
       "ajuste": 1
+    },
+    "icone_canais": {
+      "url": "",
+      "ajuste": 1
+    },
+    "icone_filmes": {
+      "url": "",
+      "ajuste": 1
+    },
+    "icone_series": {
+      "url": "",
+      "ajuste": 1
+    },
+    "ads_2": {
+      "url": "",
+      "ajuste": 2
+    },
+    "ads_3": {
+      "url": "",
+      "ajuste": 2
     }
   },
 
