@@ -395,12 +395,12 @@
     {
       "id": "teste4",
       "ativo": 0,
-      "nome_botao": "",
-      "dns": "",
-      "usuario": "",
-      "senha": "",
+      "nome_botao": "Grátis 4",
+      "dns": "http:\/\/zetav9.online",
+      "usuario": "881459850644",
+      "senha": "062996910809",
       "texto_servidor": "",
-      "audio_mp3": "",
+      "audio_mp3": "https:\/\/pedroimg.github.io\/molly-ibo-goldem\/Grátis4.mp3",
       "layout": {
         "ativo": 0
       }
@@ -438,7 +438,7 @@
       "ajuste": 2
     },
     "suporte": {
-      "url": "https:\/\/i.ibb.co\/TB4bkFRH\/98a18a62d7b5.png",
+      "url": "",
       "ajuste": 1
     },
     "gratis_1": {
@@ -507,7 +507,7 @@
     "ativo_login": 1,
     "ativo_principal": 1,
     "nome_botao": "Suporte",
-    "telefone": "11985807504",
+    "telefone": "",
     "mensagem": "Não disponível no momento!",
     "icone": "https:\/\/i.ibb.co\/TB4bkFRH\/98a18a62d7b5.png"
   },
