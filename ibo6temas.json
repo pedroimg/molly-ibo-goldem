@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "tema": 1,
+  "tema": 5,
   "servidores": [],
   "acessos_gratis": [
     {
@@ -164,6 +164,8 @@
     "icone": "",
     "mensagem": ""
   },
+  "cor_botoes": 1,
+  "transparencia": 24,
 
   "_secao_11": "────────  RÁDIOS  ────────",
   "radios": [],
@@ -174,7 +176,5 @@
     "texto": "",
     "imagem": "",
     "nome_botao": "Info"
-  },
-  "cor_botoes": 1,
-  "transparencia": 24
+  }
 }
