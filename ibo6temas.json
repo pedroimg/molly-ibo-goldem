@@ -172,8 +172,8 @@
 
   "_secao_12": "────────  INFORMAÇÕES  ────────",
   "informacoes": {
-    "ativo": 0,
-    "texto": "",
+    "ativo": 1,
+    "texto": "5este",
     "imagem": "",
     "nome_botao": "Info"
   }
