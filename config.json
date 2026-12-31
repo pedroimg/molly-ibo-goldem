@@ -560,6 +560,11 @@
       "ativo": 1,
       "nome": "Rádio Live Mix",
       "link": "https:\/\/centova.euroti.com.br:20067\/stream"
+    },
+    {
+      "ativo": 1,
+      "nome": "Sertanejo de verdade 106.7",
+      "link": "https:\/\/stream.cadena.com.br:443\/106sertaneja-ribeiraopreto?dist=tunein"
     }
   ],
 
