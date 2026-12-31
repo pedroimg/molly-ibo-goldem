@@ -2,5 +2,179 @@
   "versao": 1,
   "tema": 1,
   "servidores": [],
-  "acessos_gratis": []
+  "acessos_gratis": [
+    {
+      "id": "teste1",
+      "ativo": 1,
+      "nome_botao": "Grátis 1",
+      "dns": "http:\/\/masterminds.cfd",
+      "usuario": "47850414",
+      "senha": "33202092",
+      "texto_servidor": "Grátis 1 Rodapé ",
+      "audio_mp3": "",
+      "layout": {
+        "ativo": 0
+      }
+    },
+    {
+      "id": "teste2",
+      "ativo": 0,
+      "nome_botao": "",
+      "dns": "",
+      "usuario": "",
+      "senha": "",
+      "texto_servidor": "",
+      "audio_mp3": "",
+      "layout": {
+        "ativo": 0
+      }
+    },
+    {
+      "id": "teste3",
+      "ativo": 0,
+      "nome_botao": "",
+      "dns": "",
+      "usuario": "",
+      "senha": "",
+      "texto_servidor": "",
+      "audio_mp3": "",
+      "layout": {
+        "ativo": 0
+      }
+    },
+    {
+      "id": "teste4",
+      "ativo": 0,
+      "nome_botao": "",
+      "dns": "",
+      "usuario": "",
+      "senha": "",
+      "texto_servidor": "",
+      "audio_mp3": "",
+      "layout": {
+        "ativo": 0
+      }
+    }
+  ],
+  "imagens": {
+    "fundo_login": {
+      "url": "",
+      "ajuste": 2
+    },
+    "logo": {
+      "url": "",
+      "ajuste": 1
+    },
+    "imagem_login_direita": {
+      "url": "",
+      "ajuste": 1
+    },
+    "icone_canais": {
+      "url": "",
+      "ajuste": 1
+    },
+    "icone_filmes": {
+      "url": "",
+      "ajuste": 1
+    },
+    "icone_series": {
+      "url": "",
+      "ajuste": 1
+    },
+    "fundo_canais": {
+      "url": "",
+      "ajuste": 2
+    },
+    "fundo_filmes": {
+      "url": "",
+      "ajuste": 2
+    },
+    "fundo_series": {
+      "url": "",
+      "ajuste": 2
+    },
+    "suporte": {
+      "url": "",
+      "ajuste": 1
+    },
+    "gratis_1": {
+      "url": "",
+      "ajuste": 1
+    },
+    "gratis_2": {
+      "url": "",
+      "ajuste": 1
+    },
+    "gratis_3": {
+      "url": "",
+      "ajuste": 1
+    },
+    "ads": {
+      "url": "",
+      "ajuste": 2
+    },
+    "ads_2": {
+      "url": "",
+      "ajuste": 2
+    },
+    "ads_3": {
+      "url": "",
+      "ajuste": 2
+    },
+    "fundo_carregamento": {
+      "url": "",
+      "ajuste": 2
+    },
+    "gratis_4": {
+      "url": "",
+      "ajuste": 1
+    },
+    "suporte2": {
+      "url": "",
+      "ajuste": 1
+    }
+  },
+  "atualizacao": {
+    "ao_abrir": 1,
+    "login_segundos": 5,
+    "principal_segundos": 20,
+    "durante_reproducao": 0
+  },
+  "suporte": {
+    "ativo_login": 0,
+    "ativo_principal": 0,
+    "nome_botao": "",
+    "telefone": "",
+    "icone": "",
+    "mensagem": ""
+  },
+  "textos": {
+    "login_direita": ""
+  },
+  "rodapes": {
+    "login": "",
+    "principal": ""
+  },
+  "cor_rgb": "#247ACC",
+  "suporte2": {
+    "ativo_login": 0,
+    "ativo_principal": 0,
+    "nome_botao": "Suporte 2",
+    "telefone": "",
+    "icone": "",
+    "mensagem": ""
+  },
+
+  "_secao_11": "────────  RÁDIOS  ────────",
+  "radios": [],
+
+  "_secao_12": "────────  INFORMAÇÕES  ────────",
+  "informacoes": {
+    "ativo": 0,
+    "texto": "",
+    "imagem": "",
+    "nome_botao": "Info"
+  },
+  "cor_botoes": 1,
+  "transparencia": 24
 }
