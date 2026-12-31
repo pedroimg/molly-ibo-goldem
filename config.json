@@ -565,6 +565,11 @@
       "ativo": 1,
       "nome": "Sertanejo de Verdade 106.7",
       "link": "https:\/\/stream.cadena.com.br:443\/106sertaneja-ribeiraopreto?dist=tunein"
+    },
+    {
+      "ativo": 1,
+      "nome": "MGT Rádio Sertaneja",
+      "link": "https:\/\/cast.mgtradio.net:443\/radio\/8000\/mp3"
     }
   ],
 
